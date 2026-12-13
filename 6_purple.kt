@@ -2,7 +2,7 @@ data class Band(val id: Int, val name: String, val hex: String)
 
 fun main() {
     val rainbow = listOf(
-        Band(1, "Red", "#701516"),
+        Band(1, "Red", "#e34c26"),
         Band(2, "Orange", "#dea584"),
         Band(3, "Yellow", "#f1e05a"),
         Band(4, "Green", "#41b883"),
